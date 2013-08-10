@@ -1,0 +1,8 @@
+h2. Introduction
+
+
+h2. ICT requirements
+
+* Fonts
+* Keyboard layouts
+* Collation

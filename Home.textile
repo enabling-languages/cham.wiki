@@ -5,4 +5,6 @@ h2. ICT requirements
 
 * Fonts
 * Keyboard layouts
-* Collation
+* Collation (sorting)
+* Locale
+* Cham Web Development.

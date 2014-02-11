@@ -7,4 +7,6 @@ h2. ICT requirements
 * Keyboard layouts
 * Collation (sorting)
 * Locale
+* Transliteration tools
+* Encoding conversion tools
 * Cham Web Development.

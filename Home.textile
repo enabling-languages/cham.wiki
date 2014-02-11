@@ -7,6 +7,11 @@ h2. ICT requirements
 * Keyboard layouts
 * Collation (sorting)
 * Locale
+** cja-KH - Western Cham (Cambodia)
+** cja-VN - Western Cham (Vietnam)
+** cjm-VN - Eastern Cham (Vietnam)
 * Transliteration tools
+** Western Cham (Cambodia): Akhan Cham <> Akhan Bani
+** Eastern Cham (Vietnam): Akhar Cham <> Akhar Bani; Akhar Cham <> Akhar Rumi
 * Encoding conversion tools
 * Cham Web Development.

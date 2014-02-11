@@ -3,7 +3,7 @@ h2. Introduction
 
 h2. ICT requirements
 
-* Fonts
+* [[Unicode fonts]]
 * Keyboard layouts
 * Collation (sorting)
 * Locale

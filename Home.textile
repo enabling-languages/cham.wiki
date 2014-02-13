@@ -1,5 +1,12 @@
 h2. Introduction
 
+The main documents that specify the Cham script in Unicode are:
+
+* "Unicode chart for the Cham block":http://www.unicode.org/charts/PDF/UAA00.pdf; and
+* "Unicode standard: chapter 11":http://www.unicode.org/versions/Unicode6.2.0/ch11.pdf
+
+Documents with additional information include:
+* "N3120: Proposal for encoding the Cham script in the BMP of the UCS":std.dkuug.dk/jtc1/sc2/wg2/docs/n3120.pdf
 
 h2. ICT requirements
 

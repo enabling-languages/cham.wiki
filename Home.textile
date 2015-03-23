@@ -10,6 +10,7 @@ Documents with additional information include:
 
 h2. ICT requirements
 
+* Unicode proposal for additional Western Cham characters used in Cambodia.
 * [[Unicode fonts]]
 * Keyboard layouts
 * Collation (sorting)
